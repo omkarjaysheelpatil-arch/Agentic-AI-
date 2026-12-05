@@ -1,0 +1,9 @@
+Let's start with the basics. What exactly is an agent?
+
+An agent is a software entity within an autonomous AI system that learns from and acts on its environment. It can be a simple computer program or even a full-fledged digital human. An agent performs a simple, iterative loop:
+
+Perceives: It takes in and interprets its environment. This could be reading a user’s prompt, processing live data from a sensor, or receiving information from an external API. This Perception trait is how the agent “sees” the world.
+Reasons: Based on its internal rules or logic, the agent processes the perceived information. It runs computations, breaks down complex problems, and weighs possible actions. The Reasoning trait considers its perceived state to figure out what to do next.
+Acts: Based on its understanding, the agent updates its environment within its abilities and limitations. This Action trait allows the agent to change its environment—whether that's using a tool, generating a response, or executing a command.
+Learns: It improves and adapts to context and dynamic environments over time through observation and feedback. Agents improve their functionality through machine learning, deep learning, and reinforcement learning techniques.
+The beauty of this design is its flexibility. Agents can be as simple or as complex as you want. Recently, a new class of AI agent has become extremely popular by combining traditional software with human input and, most importantly, large language models.
